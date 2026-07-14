@@ -1,0 +1,1 @@
+<?php class AlphaStoretheme { public function load($key) { return 'alpha:' . $key; } }

@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.php7'; function alpha_php7_main() { return (new AlphaServicephp7())->read('health'); }

@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.install'; function alpha_install_main() { return (new AlphaServiceinstall())->read('health'); }

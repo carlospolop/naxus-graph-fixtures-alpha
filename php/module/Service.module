@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Store.module'; class AlphaServicemodule { public function read($key) { return (new AlphaStoremodule())->load($key); } }

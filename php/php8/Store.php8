@@ -1,0 +1,1 @@
+<?php class AlphaStorephp8 { public function load($key) { return 'alpha:' . $key; } }

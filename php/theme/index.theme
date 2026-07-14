@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.theme'; function alpha_theme_main() { return (new AlphaServicetheme())->read('health'); }

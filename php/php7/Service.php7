@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Store.php7'; class AlphaServicephp7 { public function read($key) { return (new AlphaStorephp7())->load($key); } }
